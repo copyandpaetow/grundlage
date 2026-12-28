@@ -1,0 +1,18 @@
+{
+	"name": "grundlage-next",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts",
+		"./compiler": "./src/compiler/compile.ts",
+		"./jsx-runtime": "./src/jsx-runtime.ts",
+		"./server": "./src/server/render-page.ts",
+		"./server-runtime": "./src/server/runtime.ts"
+	},
+	"scripts": {
+		"typecheck": "tsc -p tsconfig.json"
+	},
+	"dependencies": {
+		"typescript": "^7.1.2"
+	}
+}

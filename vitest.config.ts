@@ -208,6 +208,14 @@ export default defineConfig({
 				},
 			},
 			{
+				root: "./next",
+				test: {
+					name: "next",
+					include: ["src/**/*.test.ts"],
+					environment: "node",
+				},
+			},
+			{
 				root: "./lint",
 				test: {
 					name: "lint",

@@ -14,9 +14,10 @@
 		"test": "vitest",
 		"test:unit": "vitest --project unit",
 		"test:dom": "vitest --project unit --project dom --project browser-as-dom --project bundle-dom --project bundle-production --project prerender-plugin",
+		"test:next": "vitest --project next",
 		"test:cubes": "vitest --project cubes --project cubes-browser",
 		"test:browser": "vitest --project browser --project bundle-browser",
-		"test:ci": "npm run typecheck -w grundlage && vitest run",
+		"test:ci": "npm run typecheck -w grundlage && npm run typecheck -w grundlage-next && vitest run",
 		"test:engines": "BROWSERS=chromium,firefox,webkit vitest run",
 		"fuzz": "FUZZ_SCALE=10 FUZZ_FIRST_SEED=$(date +%s) BROWSERS=chromium,firefox,webkit vitest run --project dom --project browser fuzz",
 		"test:coverage": "vitest run --coverage",
@@ -43,7 +44,7 @@
 		"oxlint": "1.92.0",
 		"oxlint-tsgolint": "7.0.2006",
 		"playwright": "1.65.1",
-		"typescript": "^7.0.2",
+		"typescript": "^7.1.2",
 		"vite": "^8.0.1",
 		"vitest": "^5.0.2"
 	},
@@ -53,7 +54,8 @@
 	"workspaces": [
 		"lib",
 		"website",
-		"prerender-plugin"
+		"prerender-plugin",
+		"next"
 	],
 	"allowScripts": {
 		"fsevents": false
